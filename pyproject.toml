@@ -1,0 +1,9 @@
+[project]
+name = "uppercase-lines"
+version = "0.1.0"
+description = "Uppercase and number the lines in a text file"
+requires-python = ">=3.13,<3.14"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest"]
