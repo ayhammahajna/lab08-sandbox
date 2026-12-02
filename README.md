@@ -11,3 +11,4 @@ with its 1-based number and a colon, as in `1: HELLO`. Blank lines count, and
 the program preserves the input's line endings.
 
 Run the tests with `uv run pytest`. The project targets Python 3.13.
+Verified the restricted Docker network.
